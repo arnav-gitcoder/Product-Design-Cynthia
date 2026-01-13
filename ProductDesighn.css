@@ -1,0 +1,299 @@
+@font-face {
+    font-family: Sans;
+    src: url(GeneralSans-Regular.otf);
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Sans";
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%; 
+}
+
+#minicircle{
+    width: 15px;
+    height: 15px;
+    position: absolute;
+    z-index: 9999;
+    border-radius: 50%;
+    background-color: #fff;
+    transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
+}
+
+#main{
+    background-color: black;
+    width: 100%;            /*No height is given as we dont know the height required for the entire page*/
+}
+
+#hero{
+    position: relative;
+    color: #fff;
+    width: 100%;
+    height: 100vh;                  /*Height is used in vh to make the page dynamic*/
+    background-color: black;
+}
+
+#nav{
+    width: 100%;
+    padding: 20px 40px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;     /*Done to make the navigation bar equally distanced in width*/
+}
+
+#nav a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+}
+
+#heading{
+    margin-top: 50px;
+}
+
+#heading h1{
+    margin-left: 30px;
+    opacity: .5;
+    line-height: 1;
+    font-size: 9vw;                 /*Font Size is used in vw to make the font dynamic for all sizes*/
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+#heading #secondh1{
+    margin-left: 230px;
+}
+
+.blocktext{
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    align-items: end;
+}
+
+.blocktext h5{
+    text-transform: uppercase;
+    text-align: right;
+    font-size: 17px;
+    text-align: right;
+}
+
+#chottiheading{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    margin-top: 120px;
+    padding-right: 60px;
+}
+
+#chottiheading h5{
+    text-transform: uppercase;
+    margin-top: .5vw;
+    text-align: right;
+    font-size: 1vw;
+}
+
+#herofooter{
+    width: 100%;
+    position: absolute;                 /*Done so as the herofooter does not go outside the boundary of hero*/
+    bottom: 2%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#herofooter a{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+}
+
+#herofooter #iconset{
+    display: flex;                          /*Done to make the Circles in the same line*/
+    gap: 3px;
+}
+
+#herofooter .circle{
+    display: flex;
+    align-items: center;                    /*Done to centerize the arrows*/
+    justify-content: center;                /*Done to centerize the arrows*/
+    width: 25px;
+    height: 25px;
+    background-color: #888;             /*Make the grey circles around the arrows*/
+    border-radius: 50%;
+}
+
+#secondpage{
+    height: 100vh;
+    width: 100%;
+    background-color: black;
+    padding-top: 160px;
+    padding-right: 12vw;
+    padding-left: 4vw;
+    color: white;
+}
+
+.elem1{
+    position: relative;
+    display: flex;
+    width: 100%;
+    border-top: 1px solid #888;
+    align-content: center;
+    justify-content: space-between;
+    padding: 1vw 3vw;
+    padding-right: 0;
+}
+
+.elem1 h1{
+    font-size: 7vw;
+    opacity: .7;
+    padding: 5px 0;
+}
+
+.elem1 h5{
+    padding-top: 70px;
+}
+
+.last{
+    border-bottom: 1px solid #888;
+}
+
+.elem1 img{
+    display: none;
+    margin-top: -50px;
+    z-index: 999;
+    position: absolute;
+    height: 140%;
+}
+
+#about{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #fff;
+    padding: 10vw 10vw;
+    width: 100%;
+    background-color: black;
+    gap: 50px;
+    padding-left: 30vw;
+}
+
+#about img{
+    width: 300px;
+}
+
+#textabout{
+    width: 35rem;
+}
+
+#textabout h5{
+    text-transform: uppercase;
+    opacity: .5;
+    margin-bottom: 5px;
+}
+
+#textabout p{
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+#textabout a{
+    padding: 12px 22px;
+    border: 1px solid #fff;
+    border-radius: 100px;
+    color: #fff;
+    text-decoration: none;
+}
+
+#subscribe{
+    background-color: black;
+    color: white;
+    text-transform: uppercase;
+    padding: 30px 30px;
+    padding-bottom: 7vw;
+}
+
+#subscribe h5{
+    opacity: 0.6;
+    margin-bottom: 5px;
+}
+
+#subscribe a{
+    position: relative;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    gap: 5px;
+}
+
+.underline-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: .4px;
+    background: #fff;
+    transition: width 0.3s ease;
+}
+
+.underline-link:hover::after {
+    width: 100%;
+}
+
+#footer{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 35px;
+    color: white;
+}
+
+#footerleft{
+    display: flex;
+    gap: 25px;
+}
+
+#footerright{
+    display: flex;
+    position: relative;
+    gap: 50px;
+}
+#footerright a{
+    font-size: 14px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.underline-link2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: .4px;
+    background: #fff;
+    transition: width 0.3s ease;
+}
+
+.underline-link2:hover::after {
+    width: 100%;
+}
+
+.bounding{
+    width: fit-content;
+    overflow: hidden;
+}
+
+.bounding .boundingelem{
+    transform: translateY(100%);
+}
